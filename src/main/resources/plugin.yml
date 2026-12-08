@@ -1,0 +1,17 @@
+name: StreamVault
+version: 1.0.0
+main: com.streamvault.StreamVault
+api-version: "1.21"
+description: Auction GUI, dropper gambling tracker and profit/loss stats for streamers.
+commands:
+  vault:
+    description: Open the StreamVault menu
+    usage: /vault [wand | item <name> | in <amt> | out <amt> | dropper add <payout> | dropper remove | stats]
+    permission: streamvault.admin
+  bid:
+    description: Bid on the current auction
+    usage: /bid <amount>
+permissions:
+  streamvault.admin:
+    description: Run auctions and manage the vault
+    default: op
